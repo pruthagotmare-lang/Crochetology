@@ -257,41 +257,36 @@
             </div>
         </section>
 
-        <!-- Made so far: past work, not a price list -->
-        <section class="past-work">
+                <!-- Feedback and reviews -->
+        <section class="section">
             <div class="container">
-                <span class="badge">Past work</span>
-                <h2>Made so far</h2>
-                <p>A look at pieces I have already crocheted. These are not a price list. Message me if you would like something similar.</p>
-                <div class="gallery">
-                    <div>
-                        <img src="jungkook.webp" alt="Crochet Jungkook doll dressed in black">
-                        <p>Jungkook doll</p>
+                <h2>Feedback and reviews</h2>
+                <div class="review-grid">
+                    <div class="review-card">
+                        <img src="images/testimonial-bag.webp" alt="Customer message thanking Crochetology Chronicles for a lavender crochet bag">
                     </div>
-                    <div>
-                        <img src="tom-riddle.webp" alt="Crochet Tom Riddle doll">
-                        <p>Tom Riddle doll</p>
-                    </div>
-                    <div>
-                        <img src="smurfette.webp" alt="Crochet Smurfette doll">
-                        <p>Smurfette</p>
-                    </div>
-                    <div>
-                        <img src="santa-claus.webp" alt="Crochet Santa Claus doll">
-                        <p>Santa Claus</p>
-                    </div>
-                    <div>
-                        <img src="jesus-amigurumi.webp" alt="Crochet Jesus doll in a white robe">
-                        <p>Jesus amigurumi</p>
-                    </div>
-                    <div>
-                        <img src="giraffe.webp" alt="Crochet giraffe">
-                        <p>Giraffe</p>
+                    <div class="review-card photo-placeholder">
+                        <p>[TO REPLACE: next feedback screenshot]</p>
                     </div>
                 </div>
+
+                <h3>Write a review</h3>
+                <p>Bought something from me? Tell me how it went. Your review is sent to me by email and is not shown on the website.</p>
+                <!-- This form opens the visitor's email app -->
+                <form class="order-form" action="mailto:crochetology.chronicles@gmail.com" method="post" enctype="text/plain">
+                    <label for="review-name">Your name</label>
+                    <input type="text" id="review-name" name="name" required minlength="2" maxlength="60">
+
+                    <label for="review-product">What did you buy?</label>
+                    <input type="text" id="review-product" name="product" required minlength="2" maxlength="80">
+
+                    <label for="review-text">Your review</label>
+                    <input type="text" id="review-text" name="review" required minlength="5" maxlength="300">
+
+                    <button type="submit" class="btn">Send my review</button>
+                </form>
             </div>
         </section>
-    </main>
 
     <footer class="site-footer">
         <div class="container footer-grid">
