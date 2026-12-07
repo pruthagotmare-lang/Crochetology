@@ -389,6 +389,20 @@ a {
     box-shadow: 0 2px 8px #EBD9E1;
 }
 
+/* Highlighted feedback and review sections */
+.feedback-section {
+    background-color: #E3F1FF;
+    padding: 60px 0;
+}
+
+.feedback-section h2 {
+    color: #23466B;
+}
+
+.feedback-section p {
+    color: #40566D;
+}
+
 /* How to order steps */
 .steps {
     display: grid;
