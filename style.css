@@ -471,18 +471,8 @@ a {
     margin-bottom: 10px;
 }
 
-.photo-placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 220px;
-    padding: 20px;
-    background-color: #FFFFFF;
-    border: 3px dashed #D81B72;
-    border-radius: 16px;
-    color: #B0145A;
-    text-align: center;
-}
+.
+
 
 /* Contact page */
 .contact-grid {
